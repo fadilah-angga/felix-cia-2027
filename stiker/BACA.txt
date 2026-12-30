@@ -1,0 +1,4 @@
+1.webp = Kucing Cukurukuk, 2.webp = Bass Mendut Mendut.
+Nambah stiker: taruh file di sini, lalu di index.html cari "const PETASAN"
+dan tambah satu baris: ['stiker','3.webp','','','','Nama Stikernya'],
+Rasio bebas, nggak akan kepotong. Saran: di bawah 200 KB per file.
