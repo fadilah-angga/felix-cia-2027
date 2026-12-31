@@ -21,7 +21,7 @@ Surat utama: cari <section id="letter">
 Nyoba momen tengah malam: buka alamatnya pakai #tes di belakang
 (contoh: index.html#tes). Hitung mundurnya jadi 25 detik.
 
-Museum: bagian sendiri sesudah Bakar jagung, sandinya JMK48 (ganti di SANDI). Ketuk Haga 3x, Jinny 1x, Lana 3x buat pesan rahasia.
+Museum: bagian sendiri sesudah Bakar jagung, sandinya JMK48 (ganti di SANDI). Ketuk Haga 3x, Jinny 1x, Nala 3x buat pesan rahasia.
 
 Game The Great Smartphone War: tombol 'Masuk arena' sesudah museum atau di dalam museum.
 Banding tiga kali buat buka ronde rahasia. Teksnya di index.html, cari THE GREAT SMARTPHONE WAR.
